@@ -157,6 +157,20 @@ Through this project, I gained practical experience in:
 - Dashboard analytics
 - Cloud deployment
 
+## 📸 Application Screenshots
+
+### 1. Student Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Add Student
+![Add Student](screenshots/add_student.png)
+
+### 3. Student Records
+![Student Records](screenshots/student_records.png)
+
+### 4. API Documentation
+![API Documentation](screenshots/api_documentation.png)
+
 ## 👨‍💻 Author
 
 Developed as an independent Python full-stack development project.
